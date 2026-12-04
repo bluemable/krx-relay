@@ -1,63 +1,63 @@
 {
-  "fetched_at_kst": "2026-12-04T19:29:29+09:00",
-  "fetched_at_utc": "2026-12-04T10:29:29+00:00",
-  "epoch": 1796380169,
+  "fetched_at_kst": "2026-12-04T20:23:06+09:00",
+  "fetched_at_utc": "2026-12-04T11:23:06+00:00",
+  "epoch": 1796383386,
   "source": "naver m.stock api (domestic) / yfinance (overseas)",
   "schema": 1,
   "domestic": {
     "005930": {
       "name": "삼성전자",
-      "price": 191300.0,
-      "change": -9700.0,
-      "change_pct": -4.83,
+      "price": 190900.0,
+      "change": -10100.0,
+      "change_pct": -5.02,
       "prev_close": null,
       "market_cap": null,
       "per": null,
       "pbr": null,
-      "market_status": "OPEN",
-      "quote_time": "2026-12-04T19:29:19+09:00",
+      "market_status": "CLOSE",
+      "quote_time": "2026-12-04T20:20:23+09:00",
       "open": 206000.0,
       "high": 212000.0,
       "low": 188400.0,
-      "volume": 40710150.0,
+      "volume": 41271796.0,
       "value": null,
       "high52": 380000.0,
       "low52": 102700.0
     },
     "009150": {
       "name": "삼성전기",
-      "price": 987000.0,
-      "change": -73000.0,
-      "change_pct": -6.89,
+      "price": 981000.0,
+      "change": -79000.0,
+      "change_pct": -7.45,
       "prev_close": null,
       "market_cap": null,
       "per": null,
       "pbr": null,
-      "market_status": "OPEN",
-      "quote_time": "2026-12-04T19:29:19+09:00",
+      "market_status": "CLOSE",
+      "quote_time": "2026-12-04T20:20:27+09:00",
       "open": 1090000.0,
       "high": 1138000.0,
       "low": 958000.0,
-      "volume": 2700619.0,
+      "volume": 2769784.0,
       "value": null,
       "high52": 2417000.0,
       "low52": 247000.0
     },
     "005380": {
       "name": "현대차",
-      "price": 270500.0,
-      "change": -9500.0,
-      "change_pct": -3.39,
+      "price": 271000.0,
+      "change": -9000.0,
+      "change_pct": -3.21,
       "prev_close": null,
       "market_cap": null,
       "per": null,
       "pbr": null,
-      "market_status": "OPEN",
-      "quote_time": "2026-12-04T19:28:27+09:00",
+      "market_status": "CLOSE",
+      "quote_time": "2026-12-04T20:20:27+09:00",
       "open": 283000.0,
       "high": 298500.0,
       "low": 267000.0,
-      "volume": 1773521.0,
+      "volume": 1786654.0,
       "value": null,
       "high52": 787000.0,
       "low52": 240500.0
@@ -71,12 +71,12 @@
       "market_cap": null,
       "per": null,
       "pbr": null,
-      "market_status": "OPEN",
-      "quote_time": "2026-12-04T19:29:18+09:00",
+      "market_status": "CLOSE",
+      "quote_time": "2026-12-04T20:20:26+09:00",
       "open": 1395000.0,
       "high": 1431000.0,
       "low": 1245000.0,
-      "volume": 8707898.0,
+      "volume": 8849142.0,
       "value": null,
       "high52": 3002000.0,
       "low52": 525000.0
@@ -89,7 +89,7 @@
       "change": -276.72,
       "change_pct": -5.01,
       "market_status": "CLOSE",
-      "quote_time": "2026-12-04T16:15:00+09:00"
+      "quote_time": "2026-12-04T20:15:00+09:00"
     },
     "KOSDAQ": {
       "name": "코스닥",
@@ -97,14 +97,14 @@
       "change": -44.74,
       "change_pct": -5.92,
       "market_status": "CLOSE",
-      "quote_time": "2026-12-04T16:15:00+09:00"
+      "quote_time": "2026-12-04T20:15:00+09:00"
     }
   },
   "fx": {
     "pair": "USD/KRW",
-    "price": 1323.5,
-    "change_pct": 0.19,
-    "date": "2026-12-04T19:23:43+09:00",
+    "price": 1322.3,
+    "change_pct": 0.1,
+    "date": "2026-12-04T20:21:43+09:00",
     "endpoint": "front"
   },
   "overseas": {
@@ -199,10 +199,7 @@
       "asof": "2026-12-03"
     },
     "UGL": {
-      "price": 36.07,
-      "prev_close": 34.59,
-      "change_pct": 4.28,
-      "asof": "2026-12-03"
+      "error": "insufficient_data"
     },
     "NVDA": {
       "price": 150.57,
