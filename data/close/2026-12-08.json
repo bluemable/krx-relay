@@ -1,0 +1,252 @@
+{
+  "fetched_at_kst": "2026-12-08T05:14:40+09:00",
+  "fetched_at_utc": "2026-12-07T20:14:40+00:00",
+  "epoch": 1796674480,
+  "source": "naver m.stock api (domestic) / yfinance (overseas)",
+  "schema": 1,
+  "domestic": {
+    "005930": {
+      "name": "삼성전자",
+      "price": 186100.0,
+      "change": -2700.0,
+      "change_pct": -1.43,
+      "prev_close": null,
+      "market_cap": null,
+      "per": null,
+      "pbr": null,
+      "market_status": "CLOSE",
+      "quote_time": "2026-12-07T20:20:23+09:00",
+      "open": 191000.0,
+      "high": 193900.0,
+      "low": 183100.0,
+      "volume": 23543479.0,
+      "value": null,
+      "high52": 380000.0,
+      "low52": 102700.0
+    },
+    "009150": {
+      "name": "삼성전기",
+      "price": 958000.0,
+      "change": -7000.0,
+      "change_pct": -0.73,
+      "prev_close": null,
+      "market_cap": null,
+      "per": null,
+      "pbr": null,
+      "market_status": "CLOSE",
+      "quote_time": "2026-12-07T20:20:26+09:00",
+      "open": 980000.0,
+      "high": 1015000.0,
+      "low": 938000.0,
+      "volume": 1465618.0,
+      "value": null,
+      "high52": 2417000.0,
+      "low52": 247000.0
+    },
+    "005380": {
+      "name": "현대차",
+      "price": 268000.0,
+      "change": -1500.0,
+      "change_pct": -0.56,
+      "prev_close": null,
+      "market_cap": null,
+      "per": null,
+      "pbr": null,
+      "market_status": "CLOSE",
+      "quote_time": "2026-12-07T20:20:25+09:00",
+      "open": 269500.0,
+      "high": 272500.0,
+      "low": 261000.0,
+      "volume": 461087.0,
+      "value": null,
+      "high52": 787000.0,
+      "low52": 240500.0
+    },
+    "000660": {
+      "name": "SK하이닉스",
+      "price": 1227000.0,
+      "change": -26000.0,
+      "change_pct": -2.08,
+      "prev_close": null,
+      "market_cap": null,
+      "per": null,
+      "pbr": null,
+      "market_status": "CLOSE",
+      "quote_time": "2026-12-07T20:20:25+09:00",
+      "open": 1285000.0,
+      "high": 1290000.0,
+      "low": 1207000.0,
+      "volume": 4600662.0,
+      "value": null,
+      "high52": 3002000.0,
+      "low52": 525000.0
+    }
+  },
+  "index": {
+    "KOSPI": {
+      "name": "코스피",
+      "price": 5223.94,
+      "change": -17.61,
+      "change_pct": -0.34,
+      "market_status": "CLOSE",
+      "quote_time": "2026-12-07T20:15:00+09:00"
+    },
+    "KOSDAQ": {
+      "name": "코스닥",
+      "price": 707.27,
+      "change": -4.12,
+      "change_pct": -0.58,
+      "market_status": "CLOSE",
+      "quote_time": "2026-12-07T20:15:00+09:00"
+    }
+  },
+  "fx": {
+    "pair": "USD/KRW",
+    "price": 1313.4,
+    "change_pct": -0.58,
+    "date": "2026-12-08T05:13:43+09:00",
+    "endpoint": "front"
+  },
+  "overseas": {
+    "SPYM": {
+      "price": 84.78,
+      "prev_close": 85.71,
+      "change_pct": -1.09,
+      "asof": "2026-12-07"
+    },
+    "QQQM": {
+      "price": 264.94,
+      "prev_close": 269.52,
+      "change_pct": -1.7,
+      "asof": "2026-12-07"
+    },
+    "SCHD": {
+      "price": 35.47,
+      "prev_close": 35.71,
+      "change_pct": -0.67,
+      "asof": "2026-12-07"
+    },
+    "QLD": {
+      "price": 69.915,
+      "prev_close": 72.42,
+      "change_pct": -3.46,
+      "asof": "2026-12-07"
+    },
+    "QQQ": {
+      "price": 643.31,
+      "prev_close": 654.41,
+      "change_pct": -1.7,
+      "asof": "2026-12-07"
+    },
+    "SPYI": {
+      "price": 50.04,
+      "prev_close": 50.54,
+      "change_pct": -0.99,
+      "asof": "2026-12-07"
+    },
+    "QQQI": {
+      "price": 48.275,
+      "prev_close": 49.0,
+      "change_pct": -1.48,
+      "asof": "2026-12-07"
+    },
+    "MAIN": {
+      "price": 57.64,
+      "prev_close": 58.48,
+      "change_pct": -1.44,
+      "asof": "2026-12-07"
+    },
+    "O": {
+      "price": 59.905,
+      "prev_close": 60.25,
+      "change_pct": -0.57,
+      "asof": "2026-12-07"
+    },
+    "MO": {
+      "price": 79.155,
+      "prev_close": 79.28,
+      "change_pct": -0.16,
+      "asof": "2026-12-07"
+    },
+    "KO": {
+      "price": 96.375,
+      "prev_close": 95.72,
+      "change_pct": 0.68,
+      "asof": "2026-12-07"
+    },
+    "GOOGL": {
+      "price": 288.54,
+      "prev_close": 285.39,
+      "change_pct": 1.1,
+      "asof": "2026-12-07"
+    },
+    "AMZN": {
+      "price": 255.0732,
+      "prev_close": 254.52,
+      "change_pct": 0.22,
+      "asof": "2026-12-07"
+    },
+    "IBM": {
+      "price": 267.59,
+      "prev_close": 270.61,
+      "change_pct": -1.12,
+      "asof": "2026-12-07"
+    },
+    "IAU": {
+      "price": 70.935,
+      "prev_close": 71.13,
+      "change_pct": -0.27,
+      "asof": "2026-12-07"
+    },
+    "UGL": {
+      "price": 36.71,
+      "prev_close": 36.92,
+      "change_pct": -0.57,
+      "asof": "2026-12-07"
+    },
+    "NVDA": {
+      "price": 130.3292,
+      "prev_close": 138.81,
+      "change_pct": -6.11,
+      "asof": "2026-12-07"
+    },
+    "SKHY": {
+      "price": 125.4,
+      "prev_close": 132.32,
+      "change_pct": -5.23,
+      "asof": "2026-12-07"
+    },
+    "NASA": {
+      "price": 19.175,
+      "prev_close": 19.81,
+      "change_pct": -3.21,
+      "asof": "2026-12-07"
+    },
+    "SOXX": {
+      "price": 131.89,
+      "prev_close": 137.6,
+      "change_pct": -4.15,
+      "asof": "2026-12-07"
+    },
+    "SMH": {
+      "price": 423.27,
+      "prev_close": 440.79,
+      "change_pct": -3.97,
+      "asof": "2026-12-07"
+    },
+    "^SOX": {
+      "price": 8989.6514,
+      "prev_close": 9362.4805,
+      "change_pct": -3.98,
+      "asof": "2026-12-07"
+    }
+  },
+  "errors": [
+    "HTTP 404: https://m.stock.naver.com/api/marketindex/exchange/FX_USDKRW"
+  ],
+  "health": {
+    "domestic_ok": 4,
+    "domestic_total": 4,
+    "error_count": 1
+  }
+}
