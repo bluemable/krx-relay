@@ -1,7 +1,7 @@
 {
-  "fetched_at_kst": "2026-12-10T07:21:40+09:00",
-  "fetched_at_utc": "2026-12-09T22:21:40+00:00",
-  "epoch": 1796854900,
+  "fetched_at_kst": "2026-12-10T07:45:11+09:00",
+  "fetched_at_utc": "2026-12-09T22:45:11+00:00",
+  "epoch": 1796856311,
   "source": "naver m.stock api (domestic) / yfinance (overseas)",
   "schema": 1,
   "domestic": {
@@ -102,9 +102,9 @@
   },
   "fx": {
     "pair": "USD/KRW",
-    "price": 1319.0,
-    "change_pct": -0.04,
-    "date": "2026-12-10T06:57:55+09:00",
+    "price": 1319.5,
+    "change_pct": 0.0,
+    "date": "2026-12-10T07:40:07+09:00",
     "endpoint": "front"
   },
   "overseas": {
@@ -169,10 +169,7 @@
       "asof": "2026-12-09"
     },
     "KO": {
-      "price": 96.08,
-      "prev_close": 97.05,
-      "change_pct": -1.0,
-      "asof": "2026-12-09"
+      "error": "insufficient_data"
     },
     "GOOGL": {
       "price": 282.54,
