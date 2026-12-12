@@ -1,7 +1,7 @@
 {
-  "fetched_at_kst": "2026-12-12T08:57:01+09:00",
-  "fetched_at_utc": "2026-12-11T23:57:01+00:00",
-  "epoch": 1797033421,
+  "fetched_at_kst": "2026-12-12T09:26:00+09:00",
+  "fetched_at_utc": "2026-12-12T00:26:00+00:00",
+  "epoch": 1797035160,
   "source": "naver m.stock api (domestic) / yfinance (overseas)",
   "schema": 1,
   "domestic": {
@@ -175,10 +175,7 @@
       "asof": "2026-12-11"
     },
     "GOOGL": {
-      "price": 268.85,
-      "prev_close": 271.98,
-      "change_pct": -1.15,
-      "asof": "2026-12-11"
+      "error": "insufficient_data"
     },
     "AMZN": {
       "price": 252.39,
