@@ -1,44 +1,44 @@
 {
-  "fetched_at_kst": "2026-12-15T12:31:43+09:00",
-  "fetched_at_utc": "2026-12-15T03:31:43+00:00",
-  "epoch": 1797305503,
+  "fetched_at_kst": "2026-12-15T13:02:08+09:00",
+  "fetched_at_utc": "2026-12-15T04:02:08+00:00",
+  "epoch": 1797307328,
   "source": "naver m.stock api (domestic) / yfinance (overseas)",
   "schema": 1,
   "domestic": {
     "005930": {
       "name": "삼성전자",
-      "price": 171100.0,
-      "change": -4400.0,
-      "change_pct": -2.51,
+      "price": 170600.0,
+      "change": -4900.0,
+      "change_pct": -2.79,
       "prev_close": null,
       "market_cap": null,
       "per": null,
       "pbr": null,
       "market_status": "OPEN",
-      "quote_time": "2026-12-15T12:31:22+09:00",
+      "quote_time": "2026-12-15T13:01:21+09:00",
       "open": 175500.0,
       "high": 176400.0,
-      "low": 171000.0,
-      "volume": 13196547.0,
+      "low": 170600.0,
+      "volume": 14455555.0,
       "value": null,
       "high52": 380000.0,
       "low52": 102700.0
     },
     "009150": {
       "name": "삼성전기",
-      "price": 889000.0,
-      "change": -25000.0,
-      "change_pct": -2.74,
+      "price": 888000.0,
+      "change": -26000.0,
+      "change_pct": -2.84,
       "prev_close": null,
       "market_cap": null,
       "per": null,
       "pbr": null,
       "market_status": "OPEN",
-      "quote_time": "2026-12-15T12:31:20+09:00",
+      "quote_time": "2026-12-15T13:01:24+09:00",
       "open": 914000.0,
       "high": 925000.0,
       "low": 887000.0,
-      "volume": 495133.0,
+      "volume": 514641.0,
       "value": null,
       "high52": 2417000.0,
       "low52": 247000.0
@@ -53,30 +53,30 @@
       "per": null,
       "pbr": null,
       "market_status": "OPEN",
-      "quote_time": "2026-12-15T12:31:24+09:00",
+      "quote_time": "2026-12-15T13:02:00+09:00",
       "open": 271000.0,
       "high": 271000.0,
       "low": 264000.0,
-      "volume": 291940.0,
+      "volume": 308468.0,
       "value": null,
       "high52": 787000.0,
       "low52": 240500.0
     },
     "000660": {
       "name": "SK하이닉스",
-      "price": 1131500.0,
-      "change": -59500.0,
-      "change_pct": -5.0,
+      "price": 1128000.0,
+      "change": -63000.0,
+      "change_pct": -5.29,
       "prev_close": null,
       "market_cap": null,
       "per": null,
       "pbr": null,
       "market_status": "OPEN",
-      "quote_time": "2026-12-15T12:31:23+09:00",
+      "quote_time": "2026-12-15T13:02:00+09:00",
       "open": 1191000.0,
       "high": 1192000.0,
-      "low": 1131000.0,
-      "volume": 2341546.0,
+      "low": 1128000.0,
+      "volume": 2553886.0,
       "value": null,
       "high52": 3002000.0,
       "low52": 525000.0
@@ -85,26 +85,26 @@
   "index": {
     "KOSPI": {
       "name": "코스피",
-      "price": 4943.65,
-      "change": -187.59,
-      "change_pct": -3.66,
+      "price": 4932.52,
+      "change": -198.72,
+      "change_pct": -3.87,
       "market_status": "OPEN",
-      "quote_time": "2026-12-15T12:31:00+09:00"
+      "quote_time": "2026-12-15T13:02:00+09:00"
     },
     "KOSDAQ": {
       "name": "코스닥",
-      "price": 723.99,
-      "change": -10.18,
-      "change_pct": -1.39,
+      "price": 723.34,
+      "change": -10.83,
+      "change_pct": -1.48,
       "market_status": "OPEN",
-      "quote_time": "2026-12-15T12:31:00+09:00"
+      "quote_time": "2026-12-15T13:02:00+09:00"
     }
   },
   "fx": {
     "pair": "USD/KRW",
-    "price": 1336.3,
-    "change_pct": 0.81,
-    "date": "2026-12-15T12:30:43+09:00",
+    "price": 1337.4,
+    "change_pct": 0.9,
+    "date": "2026-12-15T12:59:12+09:00",
     "endpoint": "front"
   },
   "overseas": {
@@ -229,7 +229,10 @@
       "asof": "2026-12-14"
     },
     "SMH": {
-      "error": "insufficient_data"
+      "price": 414.88,
+      "prev_close": 427.03,
+      "change_pct": -2.85,
+      "asof": "2026-12-14"
     },
     "^SOX": {
       "price": 8886.083,
