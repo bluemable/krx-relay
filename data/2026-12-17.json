@@ -1,7 +1,7 @@
 {
-  "fetched_at_kst": "2026-12-17T20:15:21+09:00",
-  "fetched_at_utc": "2026-12-17T11:15:21+00:00",
-  "epoch": 1797506121,
+  "fetched_at_kst": "2026-12-17T22:49:18+09:00",
+  "fetched_at_utc": "2026-12-17T13:49:18+00:00",
+  "epoch": 1797515358,
   "source": "naver m.stock api (domestic) / yfinance (overseas)",
   "schema": 1,
   "domestic": {
@@ -15,7 +15,7 @@
       "per": null,
       "pbr": null,
       "market_status": "CLOSE",
-      "quote_time": "2026-12-17T20:14:22+09:00",
+      "quote_time": "2026-12-17T20:20:23+09:00",
       "open": 179600.0,
       "high": 181600.0,
       "low": 176200.0,
@@ -34,7 +34,7 @@
       "per": null,
       "pbr": null,
       "market_status": "CLOSE",
-      "quote_time": "2026-12-17T20:14:25+09:00",
+      "quote_time": "2026-12-17T20:20:25+09:00",
       "open": 997000.0,
       "high": 1000000.0,
       "low": 964000.0,
@@ -53,7 +53,7 @@
       "per": null,
       "pbr": null,
       "market_status": "CLOSE",
-      "quote_time": "2026-12-17T20:14:25+09:00",
+      "quote_time": "2026-12-17T20:20:25+09:00",
       "open": 267500.0,
       "high": 271000.0,
       "low": 260000.0,
@@ -72,7 +72,7 @@
       "per": null,
       "pbr": null,
       "market_status": "CLOSE",
-      "quote_time": "2026-12-17T20:15:25+09:00",
+      "quote_time": "2026-12-17T20:20:24+09:00",
       "open": 1233000.0,
       "high": 1248000.0,
       "low": 1208000.0,
@@ -102,9 +102,9 @@
   },
   "fx": {
     "pair": "USD/KRW",
-    "price": 1345.8,
-    "change_pct": -0.79,
-    "date": "2026-12-17T20:10:53+09:00",
+    "price": 1346.4,
+    "change_pct": -0.74,
+    "date": "2026-12-17T22:47:43+09:00",
     "endpoint": "front"
   },
   "overseas": {
@@ -175,10 +175,7 @@
       "asof": "2026-12-16"
     },
     "GOOGL": {
-      "price": 266.0,
-      "prev_close": 262.57,
-      "change_pct": 1.31,
-      "asof": "2026-12-16"
+      "error": "insufficient_data"
     },
     "AMZN": {
       "price": 250.29,
