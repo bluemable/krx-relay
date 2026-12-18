@@ -1,7 +1,7 @@
 {
-  "fetched_at_kst": "2026-12-18T22:47:53+09:00",
-  "fetched_at_utc": "2026-12-18T13:47:53+00:00",
-  "epoch": 1797601673,
+  "fetched_at_kst": "2026-12-18T23:24:23+09:00",
+  "fetched_at_utc": "2026-12-18T14:24:23+00:00",
+  "epoch": 1797603863,
   "source": "naver m.stock api (domestic) / yfinance (overseas)",
   "schema": 1,
   "domestic": {
@@ -102,9 +102,9 @@
   },
   "fx": {
     "pair": "USD/KRW",
-    "price": 1345.3,
-    "change_pct": 0.26,
-    "date": "2026-12-18T22:44:03+09:00",
+    "price": 1345.5,
+    "change_pct": 0.28,
+    "date": "2026-12-18T23:19:43+09:00",
     "endpoint": "front"
   },
   "overseas": {
