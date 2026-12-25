@@ -1,7 +1,7 @@
 {
-  "fetched_at_kst": "2026-12-25T23:19:28+09:00",
-  "fetched_at_utc": "2026-12-25T14:19:28+00:00",
-  "epoch": 1798208368,
+  "fetched_at_kst": "2026-12-25T23:43:30+09:00",
+  "fetched_at_utc": "2026-12-25T14:43:30+00:00",
+  "epoch": 1798209810,
   "source": "naver m.stock api (domestic) / yfinance (overseas)",
   "schema": 1,
   "domestic": {
