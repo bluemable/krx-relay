@@ -1,7 +1,7 @@
 {
-  "fetched_at_kst": "2026-12-26T00:12:09+09:00",
-  "fetched_at_utc": "2026-12-25T15:12:09+00:00",
-  "epoch": 1798211529,
+  "fetched_at_kst": "2026-12-26T00:51:29+09:00",
+  "fetched_at_utc": "2026-12-25T15:51:29+00:00",
+  "epoch": 1798213889,
   "source": "naver m.stock api (domestic) / yfinance (overseas)",
   "schema": 1,
   "domestic": {
@@ -139,7 +139,10 @@
       "asof": "2026-12-24"
     },
     "SPYI": {
-      "error": "insufficient_data"
+      "price": 51.12,
+      "prev_close": 50.78,
+      "change_pct": 0.67,
+      "asof": "2026-12-24"
     },
     "QQQI": {
       "price": 50.51,
