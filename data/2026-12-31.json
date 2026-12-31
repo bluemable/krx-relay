@@ -1,7 +1,7 @@
 {
-  "fetched_at_kst": "2026-12-31T13:58:41+09:00",
-  "fetched_at_utc": "2026-12-31T04:58:41+00:00",
-  "epoch": 1798693121,
+  "fetched_at_kst": "2026-12-31T21:56:44+09:00",
+  "fetched_at_utc": "2026-12-31T12:56:44+00:00",
+  "epoch": 1798721804,
   "source": "naver m.stock api (domestic) / yfinance (overseas)",
   "schema": 1,
   "domestic": {
@@ -102,9 +102,9 @@
   },
   "fx": {
     "pair": "USD/KRW",
-    "price": 1329.4,
-    "change_pct": -0.53,
-    "date": "2026-12-31T13:57:54+09:00",
+    "price": 1330.0,
+    "change_pct": -0.49,
+    "date": "2026-12-31T21:53:53+09:00",
     "endpoint": "front"
   },
   "overseas": {
@@ -145,10 +145,7 @@
       "asof": "2026-12-30"
     },
     "QQQI": {
-      "price": 49.88,
-      "prev_close": 50.18,
-      "change_pct": -0.6,
-      "asof": "2026-12-30"
+      "error": "insufficient_data"
     },
     "MAIN": {
       "price": 59.76,
@@ -235,7 +232,7 @@
       "asof": "2026-12-30"
     },
     "^SOX": {
-      "price": 9491.3506,
+      "price": 9491.3496,
       "prev_close": 9634.7998,
       "change_pct": -1.49,
       "asof": "2026-12-30"
