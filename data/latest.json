@@ -1,7 +1,7 @@
 {
-  "fetched_at_kst": "2027-01-01T12:27:06+09:00",
-  "fetched_at_utc": "2027-01-01T03:27:06+00:00",
-  "epoch": 1798774026,
+  "fetched_at_kst": "2027-01-01T14:21:01+09:00",
+  "fetched_at_utc": "2027-01-01T05:21:01+00:00",
+  "epoch": 1798780861,
   "source": "naver m.stock api (domestic) / yfinance (overseas)",
   "schema": 1,
   "domestic": {
@@ -235,7 +235,7 @@
       "asof": "2026-12-31"
     },
     "^SOX": {
-      "price": 9339.9209,
+      "price": 9339.9199,
       "prev_close": 9491.3496,
       "change_pct": -1.6,
       "asof": "2026-12-31"
